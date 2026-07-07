@@ -1,8 +1,8 @@
-What Does This Program Do?
-This program allows a user to:
-•	Encrypt a file so nobody can read it without the correct password.
-•	Decrypt the file back to its original form using the same password.
-•	Protect files using AES-256, one of the strongest encryption algorithms available today.
+# What Does This Program Do?
+## This program allows a user to:
+ - Encrypt a file so nobody can read it without the correct password.
+ - Decrypt the file back to its original form using the same password.
+ - Protect files using AES-256, one of the strongest encryption algorithms available today.
 
 
 # 🔐 AES File Encryption System
